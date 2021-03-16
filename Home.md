@@ -1,12 +1,36 @@
-Welcome to the AssistantBot wiki!
-[link ad asd da editor online](asd)
+# Home
 
-[link a mh da edito di testo](/mhmh/mh.md)
+## Tree del repo
 
-[link a mh da editor online](mh)
+```
+.
+├── Home.md (questo file)
+├── asd.md
+└── subdir
+    └── mh.md
+```
+
+## Link relativi
+
+[asd](asd)
+
+[mh](mh)
+
+[/subdir/mh.md](/subdir/mh.md)
+
+[/subdir/mh.md](/subdir/mh.md)
+
+## Test plantuml
 
 ```plantuml
 	@startuml
 	A -> B
 	@enduml
+```
+
+## Test mermaid
+
+```mermaid
+	graph TD;
+    A --> B;
 ```
