@@ -20,6 +20,8 @@
 
 [/subdir/mh](/subdir/mh)
 
+[[mh]] <-- WikiLink
+
 ## Test plantuml
 
 ```plantuml
