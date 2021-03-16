@@ -18,7 +18,7 @@
 
 [/subdir/mh.md](/subdir/mh.md)
 
-[/subdir/mh.md](/subdir/mh.md)
+[/subdir/mh](/subdir/mh)
 
 ## Test plantuml
 
