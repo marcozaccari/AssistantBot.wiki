@@ -20,7 +20,12 @@
 
 [/subdir/mh](/subdir/mh)
 
+[[asd]] <-- WikiLink
+
 [[mh]] <-- WikiLink
+
+[[Test]] <-- WikiLink
+
 
 ## Test plantuml
 
